@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Berseri Wawa</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <h1>☕ Berseri Wawa</h1>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#minuman">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="overlay"></div>
+
+      <div class="hero-text">
+        <h2>Fresh Coffee, Cozy Place</h2>
+        <p>Nongkrong aesthetic & nyaman</p>
+      </div>
+    </section>
+
+    <!-- FLOATING PROMO -->
+    <button class="promo-btn" onclick="promo()">🎉 Promo</button>
+
+    <!-- MENU MINUMAN -->
+    <section class="center">
+      <h2>☕ Menu Minuman</h2>
+
+      <div class="slider" id="minuman">
+        <div class="slide active">
+          <img src="gambar/kopi.jpg" />
+          <h2>☕ Coffee Menu</h2>
+          <ul>
+            <li>Kopi Susu Aren — Rp28.000⭐</li>
+            <li>Cappuccino — Rp30.000</li>
+            <li>Cafe Latte — Rp28.000</li>
+            <li>Americano — Rp25.000</li>
+          </ul>
+        </div>
+
+        <div class="slide">
+          <img src="gambar/kopi2.jpg" />
+          <h2>🍵 Tea Menu</h2>
+          <ul>
+            <li>Teh Manis — Rp12.000</li>
+            <li>Lemon Tea — Rp15.000</li>
+            <li>Lychee Tea — Rp18.000</li>
+            <li>Thai Tea — Rp22.000</li>
+            <li>Matcha Latte — Rp30.000</li>
+            <li>Chamomile Tea — Rp28.000</li>
+          </ul>
+        </div>
+
+        <div class="slide">
+          <img src="gambar/kopi3.jpg" />
+          <h2>🍫 Non Coffee</h2>
+          <ul>
+            <li>Chocolate — Rp28.000</li>
+            <li>Matcha Latte — Rp30.000</li>
+            <li>Red Velvet Latte — Rp32.000</li>
+            <li>Taro Latte — Rp30.000</li>
+          </ul>
+        </div>
+
+        <button onclick="nextSlide('minuman')">❯</button>
+      </div>
+    </section>
+
+    <!-- MENU MAKANAN -->
+    <section class="center">
+      <h2>🍝 Menu Makanan</h2>
+
+      <div class="slider" id="makanan">
+        <div class="slide active">
+          <img src="gambar/makanan.jpg" />
+          <h3>Main Course</h3>
+          <ul>
+            <li>Nasi Goreng Wawa — Rp35.000 ⭐</li>
+            <li>Spaghetti Carbonara — Rp45.000</li>
+            <li>Chicken Steak — Rp50.000 🔥</li>
+          </ul>
+        </div>
+
+        <div class="slide">
+          <img src="gambar/makanan2.jpg" />
+          <h3>Snack</h3>
+          <ul>
+            <li>French Fries — Rp22.000</li>
+            <li>Chicken Wings — Rp38.000</li>
+          </ul>
+        </div>
+
+        <div class="slide">
+          <img src="gambar/makanan3.jpg" />
+          <h3>Dessert</h3>
+          <ul>
+            <li>Brownies — Rp25.000</li>
+            <li>Cheesecake — Rp30.000</li>
+          </ul>
+        </div>
+
+        <button onclick="nextSlide('makanan')">❯</button>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="center">
+      <h2>📸 Gallery</h2>
+
+      <div class="gallery">
+        <img src="gambar/cafe1.jpg" />
+        <img src="gambar/cafe2.jpg" />
+        <img src="gambar/cafe3.jpg" />
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="center">
+      <h2>Tentang Kami</h2>
+      <p>
+        Berseri Wawa adalah cafe modern dengan konsep cozy dan aesthetic untuk
+        nongkrong dan foto.
+      </p>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="center">
+      <h2>⭐ Testimoni</h2>
+      <p>“Tempatnya nyaman banget!” — Salsa</p>
+      <p>“Kopi terenak!” — Dimas</p>
+      <p>“Wajib kesini!” — Aulia</p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="center">
+      <h2>📍 Kontak</h2>
+      <p>Pekanbaru</p>
+      <p>@berseriewawa</p>
+      <p>0895-0908-0430</p>
+    </section>
+
+    <!-- RESERVASI -->
+    <section class="center">
+      <h2>Reservasi Meja</h2>
+      <form>
+        <input type="text" placeholder="Nama" />
+        <input type="number" placeholder="Jumlah Orang" />
+        <input type="date" />
+        <button>Booking</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>© 2026 Berseri Wawa</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

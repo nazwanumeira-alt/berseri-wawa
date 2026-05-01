@@ -1,0 +1,146 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #3e2723;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    text-align: center;
+    padding: 20px;
+    background: #5d4037;
+}
+
+.navbar a {
+    margin: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 500px;
+    background: url('gambar/hero-cafe.jpg') center/cover;
+    position: relative;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+/* PROMO FLOAT */
+.promo-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #c8a27c;
+    border: none;
+    padding: 12px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+/* CENTER SECTION */
+.center {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* MENU */
+.menu-box {
+    max-width: 500px; 
+    margin: auto;
+}
+
+.menu-box img {
+    width: 80%;
+   max-width: 540px;
+   height: auto;
+
+}
+
+/* GRID */
+
+.slider {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+
+.slide {
+    display: block;
+    background: #5d4037;
+    padding: 15px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.slide.active {
+    display: block;
+}
+
+
+.slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+
+.slider button {
+    display: none;
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 300px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 45px;
+}
+
+/* FORM */
+input {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: #8d6e63;
+    border: none;
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #5d4037;
+}
